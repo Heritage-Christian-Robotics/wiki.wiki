@@ -1,0 +1,7 @@
+**The Repos in the organization:** These are some good examples of what past programmers at HCS have done. Perhaps eventually I'll add some commentary to each repo on how well the code actually performed.
+
+**[BLRS Wiki:](https://wiki.purduesigbots.com)** This contains some interesting commentary on both mechanical and programming decisions. BLRS teams are one of, if not the best, teams out there for VexU.
+
+**[PROS Wiki:](https://pros.cs.purdue.edu/v5/getting-started/new-users.html)** This is an incredibly useful piece of documentation on PROS, Purdue's alternative to VexCode. VexCode is great, but PROS provides more flexibility. If you're a big fan of Linus Torvalds, PROS allows you to write all your code in C. If not, it's also a programming language with a ton of support (since Purdue's students work pretty hard to keep the tool up to date with no bugs). It's open source and massive, allowing you to do a ton of things that VexCode simply won't allow you to do. VexCode is also just ugly and has terrible documentation. (DISCLAIMER: I'm definitely biased, and used PROS 2.5 out of my 4 highschool years)
+
+**[VexCode Documentation:](https://api.vex.com/v5/home/cpp/index.html)** It's not the best but it does exist. If you're using VexCode text, this is one of your best references to determining what is going on. This is a link to the C++ docs, there should also be Python docs and blockcode docs on the website but I linked to the C++ docs because C++ is superior.
